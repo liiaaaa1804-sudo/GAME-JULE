@@ -1,0 +1,15 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+
+# Log files
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
